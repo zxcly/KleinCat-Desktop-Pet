@@ -1169,7 +1169,7 @@ internal sealed partial class PetForm : Form
         g.TranslateTransform(dragging ? PickupGrip.X : 160, dragging ? PickupGrip.Y : 320 + (float)bob);
         g.RotateTransform(rotation);
         g.ScaleTransform(stretchX, stretchY);
-        if (moving && walkTarget < preciseX) g.ScaleTransform(-1, 1);
+        if (clipKey == "walk" && moving && walkTarget > preciseX) g.ScaleTransform(-1, 1); // 原图朝左，向右爬时才翻转。
         var destination = dragging
             ? new RectangleF(-width * .492f, -height * .428f, width, height)
             : new RectangleF(-width / 2, -height, width, height);
