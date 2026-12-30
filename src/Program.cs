@@ -378,7 +378,7 @@ internal sealed partial class PetForm : Form
     private float gaze;
     private Point lastMouse;
     private double bubbleUntil = 5;
-    private string bubble = "你好，我是克莱恩。\n双击找我聊天，右键打开菜单。";
+    private string bubble = "你好，我叫克莱恩·莫雷蒂，\n你也可以称呼我为愚者。";
     private string action = "idle";
     private float? walkTarget;
     private float preciseX;
