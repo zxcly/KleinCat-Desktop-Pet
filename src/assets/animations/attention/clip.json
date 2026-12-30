@@ -1,0 +1,21 @@
+{
+  "rows": 5,
+  "columns": 4,
+  "frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "sheet": "../../cat-attention-fishing-formulas.png",
+  "rowBounds": [
+    0,
+    215,
+    445,
+    658,
+    835,
+    1024
+  ],
+  "fps": 3,
+  "loop": true
+}

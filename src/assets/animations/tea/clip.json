@@ -1,0 +1,19 @@
+{
+  "sheet": "../../cat-treats.png",
+  "columns": 4,
+  "rows": 3,
+  "rowBounds": [
+    0,
+    365,
+    690,
+    1086
+  ],
+  "frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fps": 4,
+  "loop": true
+}

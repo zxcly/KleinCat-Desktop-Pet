@@ -1,0 +1,28 @@
+{
+  "columns": 4,
+  "rows": 2,
+  "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "fixedBounds": [
+    24,
+    48,
+    419,
+    350
+  ],
+  "loop": true,
+  "rowBounds": [
+    0,
+    433,
+    887
+  ],
+  "fps": 8,
+  "sheet": "../../cat-scruff-horizontal.png"
+}

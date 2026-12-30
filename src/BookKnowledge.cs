@@ -14,7 +14,7 @@ internal sealed class BookKnowledge
     private static readonly Regex LinkPattern = new("<a[^>]+href=\"([^\"]+\\.xhtml)\"[^>]*>(.*?)</a>", RegexOptions.Singleline | RegexOptions.IgnoreCase | RegexOptions.Compiled);
     private static readonly Regex ParagraphPattern = new("<p(?:\\s[^>]*)?>(.*?)</p>", RegexOptions.Singleline | RegexOptions.IgnoreCase | RegexOptions.Compiled);
     private static readonly Regex TagPattern = new("<[^>]+>", RegexOptions.Singleline | RegexOptions.Compiled);
-    internal static string BookPath => Path.Combine(Program.DataDir, "books", "诡秘之主.epub");
+    internal static string BookPath => Program.ExistingData(Path.Combine("books", "诡秘之主.epub"));
     internal static bool Available => File.Exists(BookPath);
     internal static int PassageCount => Instance.Value.passages.Count;
 
@@ -112,3 +112,4 @@ internal sealed class BookKnowledge
         return string.Join("\n\n", chosen.Select(item => $"【{item.passage.Chapter}】\n{item.passage.Text}"));
     }
 }
+

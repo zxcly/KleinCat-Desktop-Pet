@@ -1,0 +1,22 @@
+{
+  "rows": 2,
+  "columns": 4,
+  "frames": [
+    0,
+    1,
+    2,
+    3,
+    3,
+    2,
+    1,
+    0
+  ],
+  "fps": 3,
+  "loop": true,
+  "rowBounds": [
+    0,
+    510,
+    887
+  ],
+  "sheet": "../../cat-bin-beg.png"
+}

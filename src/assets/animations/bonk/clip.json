@@ -1,0 +1,20 @@
+{
+  "rows": 4,
+  "rowBounds": [
+    0,
+    286,
+    530,
+    797,
+    1024
+  ],
+  "sheet": "../../cat-touch-pride-sleep.png",
+  "frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fps": 2,
+  "loop": false,
+  "columns": 4
+}

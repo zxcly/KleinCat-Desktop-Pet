@@ -1,0 +1,19 @@
+{
+  "sheet": "../../cat-box-greeting.png",
+  "columns": 4,
+  "rows": 2,
+  "rowBounds": [
+    0,
+    470,
+    887
+  ],
+  "frames": [
+    4,
+    5,
+    6,
+    6,
+    7
+  ],
+  "fps": 2,
+  "loop": false
+}

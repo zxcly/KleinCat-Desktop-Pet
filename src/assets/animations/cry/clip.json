@@ -1,0 +1,20 @@
+{
+  "rows": 4,
+  "columns": 4,
+  "frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fps": 3,
+  "loop": true,
+  "rowBounds": [
+    0,
+    280,
+    550,
+    807,
+    1086
+  ],
+  "sheet": "../../cat-emotions.png"
+}

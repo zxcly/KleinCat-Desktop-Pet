@@ -1,0 +1,17 @@
+{
+  "sheet": "../../cat-pinch.png",
+  "columns": 4,
+  "rows": 1,
+  "rowBounds": [
+    0,
+    724
+  ],
+  "frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fps": 4,
+  "loop": false
+}

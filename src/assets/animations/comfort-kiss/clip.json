@@ -1,0 +1,13 @@
+{
+  "frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fps": 3,
+  "sheet": "../../cat-comfort-kiss.png",
+  "loop": false,
+  "rows": 1,
+  "columns": 4
+}

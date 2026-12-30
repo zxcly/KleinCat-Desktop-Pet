@@ -1,0 +1,22 @@
+{
+  "rows": 6,
+  "rowBounds": [
+    0,
+    225,
+    404,
+    612,
+    815,
+    927,
+    1086
+  ],
+  "frames": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "columns": 4,
+  "loop": true,
+  "fps": 8,
+  "sheet": "../../cat-actions.png"
+}

@@ -1,0 +1,20 @@
+{
+  "rows": 4,
+  "rowBounds": [
+    0,
+    324,
+    612,
+    847,
+    1086
+  ],
+  "sheet": "../../cat-loss-emotions.png",
+  "frames": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "fps": 3,
+  "loop": true,
+  "columns": 4
+}

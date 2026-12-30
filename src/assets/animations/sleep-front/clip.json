@@ -1,0 +1,18 @@
+{
+  "sheet": "../../cat-front-sleep.png",
+  "columns": 4,
+  "rows": 2,
+  "rowBounds": [
+    0,
+    550,
+    1024
+  ],
+  "frames": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "fps": 3,
+  "loop": true
+}

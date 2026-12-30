@@ -1,0 +1,19 @@
+{
+  "loop": true,
+  "frames": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "columns": 4,
+  "rows": 3,
+  "rowBounds": [
+    0,
+    350,
+    670,
+    1024
+  ],
+  "sheet": "../../cat-ai-moods.png",
+  "fps": 3
+}

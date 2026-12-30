@@ -4,7 +4,21 @@
 
 ![克喵预览](docs/preview.png)
 
-[▶ 观看克喵功能演示](docs/克喵功能演示.mp4)
+[▶ 观看早期版本演示](docs/克喵功能演示.mp4)
+
+## 快速上手
+
+克喵只保留黑猫形态。单击捏脸，双击聊天，按住拖动，右键打开菜单。
+
+| 想做什么 | 操作 |
+| --- | --- |
+| 陪你打字 | 右键「跟打与机械键音」，可单独静音，也可关闭跟打 |
+| 听一段旧事 | 右键「听克莱恩聊聊」，七个离线话题共 28 句原创对白 |
+| 找文件 | Ctrl + Alt + F，在所选目录按文件名查找，双击定位 |
+| 记待办 | Ctrl + Alt + T，可设提醒，勾选完成 |
+| 改人设或切换模型 | 双击进入聊天，在「模型设置」里选择或恢复克莱恩人设 |
+
+快捷键被占用时也可以使用右键菜单。到期提醒需要克喵运行，手动睡眠期间会延后。跟打只使用键盘活动通知，不读取或记录按键内容。
 
 ## 功能
 
@@ -31,21 +45,29 @@ dotnet run --project src/KleinPet.csproj
 dotnet publish src/KleinPet.csproj -c Release -r win-x64 --self-contained true -o publish
 ```
 
+可用 `dotnet run --project src/KleinPet.csproj -- --self-test` 检查素材和原有互动。完整离线自检请指定一个新的空目录，避免覆盖已有的测试报告。
+
+```powershell
+$check = New-Item -ItemType Directory -Path (Join-Path $env:TEMP ([guid]::NewGuid().ToString()))
+dotnet run --project src/KleinPet.csproj -- --check-upgrade $check.FullName
+Get-Content (Join-Path $check.FullName 'checks.txt') -Encoding UTF8
+```
+
 ## AI 配置
 
-右键托盘里的克喵，打开 AI 模型设置：
+右键托盘里的克喵，打开 AI 模型设置。
 
 - 本地模式默认连接 `http://127.0.0.1:11434`，模型名可自行修改。
-- API 模式兼容常见 Chat Completions 接口，密钥只保存在本机 `data/ai-settings.json`。
+- API 模式兼容常见 Chat Completions 接口，新版保存设置时，密钥由当前 Windows 账户加密后写入本机 `data/ai-settings.json`。旧配置请重新保存一次。
 - API 密钥、聊天记录和个人配置不会写进源码仓库。
 
 ## 可选原著记忆
 
-如果你合法持有相应 EPUB，可自行放到程序旁的 `data/books/诡秘之主.epub`。克喵会在相关聊天中检索少量片段，用来唤起和核对角色记忆。电子书不会包含在本仓库中；API 模式下，检索到的少量相关文字会发送给所选接口。
+如果你合法持有相应 EPUB，可自行放到程序目录上一级的 `data/books/诡秘之主.epub`。克喵会在相关聊天中检索少量片段，用来唤起和核对角色记忆。电子书不会包含在本仓库中；API 模式下，检索到的少量相关文字会发送给所选接口。
 
 ## 隐私
 
-桌宠动画和日常互动在本地运行。只有主动发送 AI 聊天消息时，程序才会请求所选模型。本仓库不包含电子书、API 密钥、用户存档或个人聊天。
+桌宠动画和日常互动在本地运行。待办、个人设置保存在程序目录上一级的 `data` 中。只有主动发送 AI 聊天消息时，程序才会请求所选模型。本仓库不包含电子书、API 密钥、用户存档或个人聊天。
 
 ## 开源与素材授权
 

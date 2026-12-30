@@ -1,0 +1,15 @@
+{
+  "sheet": "../../cat-selected-front.png",
+  "columns": 4,
+  "rows": 2,
+  "rowBounds": [
+    0,
+    447,
+    887
+  ],
+  "frames": [
+    0
+  ],
+  "fps": 4,
+  "loop": true
+}

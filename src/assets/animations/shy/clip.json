@@ -1,0 +1,20 @@
+{
+  "sheet": "../../cat-expressions.png",
+  "columns": 4,
+  "rows": 4,
+  "fps": 6,
+  "loop": true,
+  "rowBounds": [
+    0,
+    330,
+    625,
+    925,
+    1254
+  ],
+  "frames": [
+    12,
+    13,
+    14,
+    15
+  ]
+}

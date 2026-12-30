@@ -1,0 +1,19 @@
+{
+  "sheet": "../../cat-think-ask.png",
+  "columns": 4,
+  "rows": 2,
+  "rowBounds": [
+    0,
+    520,
+    1024
+  ],
+  "frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fps": 4,
+  "loop": true,
+  "horizontalInset": 18
+}

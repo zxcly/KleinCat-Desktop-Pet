@@ -9,7 +9,8 @@
     <ApplicationIcon Condition="Exists('assets/cat.ico')">assets/cat.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
-    <Content Include="assets/**/*.png" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="assets/**/*.png" Exclude="assets/typing-cat.png" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="assets/typing-cat.png" Link="typing-cat.png" TargetPath="typing-cat.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
     <Content Include="assets/**/*.json" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   <ItemGroup>

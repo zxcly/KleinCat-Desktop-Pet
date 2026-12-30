@@ -1,0 +1,20 @@
+{
+  "rows": 4,
+  "columns": 4,
+  "frames": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "sheet": "../../cat-comfort.png",
+  "rowBounds": [
+    0,
+    270,
+    520,
+    769,
+    1024
+  ],
+  "fps": 2,
+  "loop": false
+}

@@ -1,0 +1,20 @@
+{
+  "fps": 2,
+  "columns": 4,
+  "frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "sheet": "../../cat-sleep-extra.png",
+  "rowBounds": [
+    0,
+    290,
+    540,
+    780,
+    1024
+  ],
+  "rows": 4,
+  "loop": true
+}
