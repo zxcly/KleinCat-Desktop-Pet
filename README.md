@@ -2,6 +2,17 @@
 
 一只戴小礼帽的黑色猫猫虫桌宠。它会睡觉、数金币、讨饭、摸鱼、安慰你，也能通过本地 Ollama 或 OpenAI 兼容接口聊天。
 
+## 下载克喵 v2.0.1
+
+适用于 Windows 10 / 11 x64，内置 .NET 运行环境。任选一种即可。
+
+- **[下载安装版（推荐）](https://github.com/zxcly/KleinCat-Desktop-Pet/releases/download/v2.0.1/KleinCat-Setup-x64.exe)**，双击运行，可创建桌面快捷方式。安装程序尚未数字签名。
+- **[下载便携版](https://github.com/zxcly/KleinCat-Desktop-Pet/releases/download/v2.0.1/KleinCat-Portable-x64.zip)**，解压整个压缩包后，双击 `app` 文件夹里的 `克喵.exe`。
+
+升级前请从系统托盘退出旧版并备份 `data` 文件夹。新安装不会自动迁移存档。普通互动可以离线使用，AI 聊天需要另行配置模型。
+
+[查看更新说明与 SHA-256 校验值](https://github.com/zxcly/KleinCat-Desktop-Pet/releases/tag/v2.0.1)
+
 ![克喵预览](docs/preview.png)
 
 [▶ 观看早期版本演示](docs/克喵功能演示.mp4)
@@ -12,6 +23,7 @@
 
 | 想做什么 | 操作 |
 | --- | --- |
+| 让克喵在桌面爬行 | 右键「外观、提醒与设置」，勾选「猫猫虫蠕动」 |
 | 陪你打字 | 右键「跟打与机械键音」，可单独静音，也可关闭跟打 |
 | 听一段旧事 | 右键「听克莱恩聊聊」，七个离线话题共 28 句原创对白 |
 | 找文件 | Ctrl + Alt + F，在所选目录按文件名查找，双击定位 |
@@ -32,7 +44,7 @@
 
 ## 运行与编译
 
-需要 Windows 10/11 和 .NET 10 SDK。
+从源码编译需要 Windows 10/11 和 .NET 10 SDK。
 
 ```powershell
 dotnet restore src/KleinPet.csproj
